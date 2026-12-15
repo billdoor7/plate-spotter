@@ -1,4 +1,4 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#efdcff"><title>Plate Spotter · Puzzle Club</title><meta name="description" content="Four license plate puzzle games plus a shared daily challenge. Free, fictional plates and no account required."><style>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#ffe5a2"><title>Plate Spotter · Puzzle Club</title><meta name="description" content="License plate puzzles, a 50-state trivia road trip, and a shared daily challenge. Free, fictional plates and no account required."><style>
 :root{--ink:#17343b;--muted:#597077;--cream:#f7f3e9;--paper:#fffefa;--border:#dedbd0;--green:#176b55;--orange:#b84d38;--gold:#f1c76d}*{box-sizing:border-box}body{margin:0;background:var(--cream);font:16px/1.45 system-ui,sans-serif;color:var(--ink)}button{font:inherit;cursor:pointer;touch-action:manipulation}button:focus-visible{outline:3px solid #c97f22;outline-offset:3px}button:disabled{cursor:default}header{background:var(--ink);color:#fff9e8;border-bottom:5px solid var(--gold);padding:25px 18px}.wrap{max-width:760px;margin:auto}.eyebrow{font-size:11px;font-weight:850;letter-spacing:.19em;text-transform:uppercase}h1{font-size:clamp(35px,7vw,56px);letter-spacing:-.065em;line-height:1;margin:8px 0}header p{margin:9px 0 0;color:#d8e5df;font-size:14px}.headrow{display:flex;justify-content:space-between;align-items:center;gap:12px}.seal{border:1px solid #a2b8b2;border-radius:50%;display:grid;place-content:center;text-align:center;flex:0 0 67px;height:67px;transform:rotate(8deg);font-size:10px;font-weight:800;line-height:1.2}.seal b{font-size:24px;color:var(--gold)}main{padding:18px 14px 38px}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.stat{border:1px solid var(--border);background:var(--paper);border-radius:12px;padding:10px 12px}.stat span{display:block;font-size:10px;letter-spacing:.1em;font-weight:800;color:var(--muted)}.stat b{font-size:25px;line-height:1.2}nav{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:16px 0}nav button{background:transparent;border:1px solid var(--border);border-radius:10px;color:var(--ink);padding:11px 6px;font-weight:750;font-size:13px;min-height:54px}nav button.active{background:var(--ink);color:white;border-color:var(--ink)}.panel{background:var(--paper);border:1px solid var(--border);border-radius:18px;padding:clamp(14px,4vw,26px);box-shadow:0 8px 30px #172b3608}.sub{color:var(--muted);font-size:14px;margin:4px 0 20px}h2{margin:0;font-size:25px;letter-spacing:-.035em}.tag{font-size:10px;font-weight:800;letter-spacing:.13em;color:var(--green);text-transform:uppercase;margin-bottom:5px}.plate{position:relative;background:linear-gradient(#fffefa,#f5f4ee);border:2px solid #b6b8b0;border-radius:9px;box-shadow:0 3px 0 #c5c8bf,inset 0 0 0 3px #fff;padding:8px 6px 9px;text-align:center;color:#174375;min-width:0;overflow:hidden}.plate:before,.plate:after{content:'';position:absolute;top:7px;width:5px;height:5px;background:#b3b8b5;border-radius:50%}.plate:before{left:8px}.plate:after{right:8px}.state{display:block;font-family:Georgia,serif;color:#bc4639;font-style:italic;font-size:15px;line-height:1.1}.number{font:800 clamp(20px,6vw,42px)/1.2 ui-monospace,SFMono-Regular,Consolas,monospace;letter-spacing:.025em;white-space:nowrap}.bottom{font-size:8px;letter-spacing:.13em;color:#6a7680;font-weight:800}.hero{max-width:390px;margin:20px auto}.hero .plate{padding:14px 10px}.hero .number{font-size:clamp(36px,9vw,58px)}.hero .state{font-size:21px}.hero .bottom{font-size:9px}.prompt{font-weight:750;margin:18px 0 12px}.choices{display:grid;grid-template-columns:1fr 1fr;gap:9px}.choice,.action{border:1px solid #c9d0c8;background:#fff;color:var(--ink);border-radius:10px;padding:12px 9px;font-weight:700;min-height:48px}.choice:hover:not(:disabled),.tile:hover:not(:disabled){border-color:var(--green)}.choice.correct,.tile.correct{background:#e1f2e8;border-color:#35936d;color:#14553f}.choice.wrong,.tile.wrong{background:#fae7e2;border-color:#bd6958;color:#912e21}.action{background:var(--ink);color:#fff;border-color:var(--ink);padding:12px 18px}.action.secondary{background:transparent;color:var(--ink);border-color:var(--border)}.action:disabled{opacity:.4}.footer{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-top:16px;flex-wrap:wrap}.feedback{margin-top:14px;padding:12px;border-radius:10px;background:#edf3ee;font-size:14px}.feedback.bad{background:#fae7e2}.feedback:empty{display:none}.equation{font:800 clamp(22px,6vw,36px)/1.4 ui-monospace,monospace;text-align:center;background:#eaf0eb;padding:13px;border-radius:12px}.board{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin-top:12px}.tile{background:none;border:2px solid transparent;border-radius:10px;padding:2px;min-width:0;color:var(--ink)}.tile .plate{padding:9px 1px 7px}.tile .number{font-size:clamp(12px,2.65vw,22px);letter-spacing:-.03em}.tile .state{font-size:10px}.tile .bottom{font-size:6px;letter-spacing:.03em}.tile.selected{border-color:var(--green);background:#c7e1d4}.tile.selected .plate{background:#e2f3e7}.tile:disabled{opacity:.8}.solved{padding:10px;border-radius:10px;margin-top:8px;font-size:13px;color:#193a37;background:#e1efdf}.solved b{display:block}.solved.g1{background:#f8e6b6}.solved.g2{background:#dce8f5}.solved.g3{background:#ebdff4}.odd{display:grid;grid-template-columns:1fr 1fr;gap:11px}.odd .tile .number{font-size:clamp(23px,6vw,40px)}.odd .tile .state{font-size:16px}.tiny{font-size:12px;color:var(--muted)}footer{text-align:center;font-size:12px;color:var(--muted);padding:16px}.reset{border:0;background:transparent;color:var(--muted);text-decoration:underline;font-size:12px}.hint{margin:12px 0 0;color:var(--muted);font-size:13px}.hidden{display:none}@media(max-width:480px){nav{grid-template-columns:repeat(2,1fr)}.panel{padding:14px}.board{gap:3px}.tile{padding:1px}.tile .number{font-size:clamp(11px,3.05vw,15px)}.tile .state{font-size:9px}.tile .bottom{font-size:5px}.tile .plate:before,.tile .plate:after{display:none}.stat{padding:9px}.stat b{font-size:23px}}
 
 nav button:last-child{border-color:#b58637}
@@ -76,6 +76,39 @@ nav button:nth-child(2) .nav-icon{background:#ffe9ac;color:#75471c}nav button:nt
 @media(max-width:480px){nav{margin:12px 0;gap:6px}.panel{border-radius:18px}.hero{margin:12px auto 11px}.headrow:after{bottom:10px}.hero .number{font-size:clamp(31px,9vw,52px)}.board .tile .number{font-size:clamp(10px,3.12vw,14px)}}
 @media(max-width:360px){.headrow{min-height:142px}.mascot{flex-basis:77px}h1{font-size:36px}.stat i{display:none}.stat{grid-template-columns:1fr}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.celebration{display:none}.mascot:hover svg,nav button:hover,.choice:hover:not(:disabled),.action:hover:not(:disabled){transform:none}}
+/* Sunbeam yellow, tangerine and mint join the original pastel arcade palette. */
+body{background:radial-gradient(circle at 10% 7%,#ffefd1 0,transparent 28rem),radial-gradient(circle at 95% 45%,#e6f5e6 0,transparent 30rem),#fffaf1}
+header{background:linear-gradient(116deg,#ffe5a2 0%,#ffe4cd 39%,#f4dcfa 76%,#e6e5ff 100%);box-shadow:inset 0 -4px 0 #edcd96}
+.headrow:after{background:repeating-linear-gradient(90deg,#bc7952 0 17px,transparent 17px 30px)}
+.stat:nth-child(1){background:#ffead3}.stat:nth-child(2){background:#fff1bb}.stat:nth-child(3){background:#daf1e1}
+.stat:nth-child(1) i{color:#a85932}.stat:nth-child(2) i{color:#946524}.stat:nth-child(3) i{color:#2b7150}
+nav button:nth-child(4) .nav-icon{background:#ffdfc8;color:#974926}
+nav button[data-mode="daily"]:not(.active){background:#fff0be;border-color:#e6c982}
+nav button[data-mode="states"]:not(.active){background:#dff3e5;border-color:#b9ddc7}
+nav button[data-mode="states"] .nav-icon{background:#b8e4cc;color:#225b40}
+nav button[data-mode="daily"].active,nav button[data-mode="states"].active{background:#4a315e;color:white;border-color:#4a315e}
+@media(min-width:651px){nav{grid-template-columns:repeat(6,minmax(0,1fr));gap:7px}nav button{font-size:clamp(10px,1.25vw,13px);gap:6px;padding-inline:7px}}
+@media(min-width:481px) and (max-width:650px){nav{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:480px){nav button:last-child{grid-column:auto}}
+.panel:before{background:linear-gradient(90deg,#f8a978 0 30%,#ffdc87 30% 55%,#a8dec1 55% 80%,#c3aaec 80%)}
+.hero{background:repeating-linear-gradient(128deg,#f9e4bc 0 11px,#fff3d8 11px 22px)}
+.quiz-toolbar{display:flex;align-items:flex-start;justify-content:space-between;gap:9px;margin:12px 0 9px;flex-wrap:wrap}
+.passport-count{padding:7px 10px;background:#e0f2e6;border:1px solid #badcc7;border-radius:99px;color:#285b44;font-size:13px;font-weight:850}
+.quiz-toolbar fieldset{border:0;padding:0;margin:0;display:flex;gap:4px;flex-wrap:wrap}
+.quiz-toolbar legend{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.quiz-toolbar button{border:1px solid #deccdf;border-radius:99px;background:white;color:#584062;padding:6px 10px;font-size:12px;min-height:40px;font-weight:700}
+.quiz-toolbar button[aria-pressed=true]{background:#ffedd3;border-color:#d5a777;color:#6e4528}
+.state-card{max-width:510px;margin:14px auto;border:2px solid var(--card-line);border-radius:16px;text-align:center;background:var(--card);color:var(--card-ink);padding:13px 12px;box-shadow:0 4px 0 #55476925}
+.state-card .state{font-family:inherit;font-style:normal;font-size:13px;font-weight:850;letter-spacing:.11em;text-transform:uppercase;color:inherit}
+.state-card .number{font-size:clamp(24px,7.3vw,46px);display:block;margin:3px auto 4px;white-space:normal}
+.state-card .scene{display:block;color:inherit;font-family:ui-rounded,'Trebuchet MS',sans-serif;font-weight:800;font-size:14px;line-height:1.3}
+.state-source{font-size:13px;padding-top:4px;margin:6px 0 0}.state-source a,.state-passport a{color:#603676;text-decoration:underline}
+.state-passport{margin:13px 0 0;background:#fffaee;border:1px solid #f0dfbf;border-radius:10px;padding:7px 10px;font-size:13px}
+.state-passport summary{cursor:pointer;color:#574137;font-weight:800;padding:3px 1px}
+.state-passport ul{list-style:none;padding:0;margin:8px 0;display:grid;grid-template-columns:repeat(5,1fr);gap:5px}
+.state-passport li{background:#fff;border:1px solid #e5d6de;border-radius:5px;text-align:center;font-size:11px;padding:2px 3px;color:#624a67}
+.state-passport li.stamped{background:#dbf2e2;border-color:#b9dfc7;color:#285c43;font-weight:850}
+@media(max-width:365px){.quiz-toolbar button{padding-inline:8px}.quiz-toolbar{justify-content:flex-start}}
 </style></head><body><header><div class="wrap headrow"><div class="hero-copy"><div class="eyebrow">The roadside puzzle club</div><h1>Plate Spotter<em>.</em></h1><p>Little puzzles for the passenger seat.</p></div><button type="button" class="mascot" id="mascot" aria-label="Honk the little arcade car">
   <span class="bubble" id="mascot-bubble" aria-live="polite">Beep?</span>
   <svg viewBox="0 0 254 142" aria-hidden="true">
@@ -115,7 +148,7 @@ const patterns=[
 {n:'Each digit doubles',s:['124','248'],e:'Multiply each digit by two to get the next.'},
 {n:'Each digit halves',s:['842','421'],e:'Divide each digit by two to get the next.'}];
 function prefix(){return pick('123456789')+Array.from({length:3},()=>pick(letters)).join('')}
-const modes=[['spot','Plate Spotter'],['equation','Hidden Equation'],['connections','Plate Connections'],['odd','Odd Plate Out'],['daily','Daily Drive']];let mode='spot',dailyMode=false,round={},selected=new Set(),done=false;
+const modes=[['spot','Plate Spotter'],['equation','Hidden Equation'],['connections','Plate Connections'],['odd','Odd Plate Out'],['daily','Daily Drive'],['states','State Road Trip']];let mode='spot',dailyMode=false,round={},selected=new Set(),done=false;
 const dailyModes=['spot','equation','odd'];
 function dayKey(){let p=new Intl.DateTimeFormat('en-US',{timeZone:'America/Los_Angeles',year:'numeric',month:'2-digit',day:'2-digit'}).formatToParts();let d=Object.fromEntries(p.map(x=>[x.type,x.value]));return d.year+'-'+d.month+'-'+d.day}
 function seedRandom(key){let n=2166136261;for(const c of key)n=Math.imul(n^c.charCodeAt(0),16777619);return ()=>{n=(Math.imul(n,1664525)+1013904223)>>>0;return n/4294967296}}
@@ -150,11 +183,173 @@ function equation(){let q,full;if(equationFirst&&!dailyMode){q={ns:[1,2,3],os:['
 function connections(){let families=shuffle(patterns.slice(0,6)).slice(0,4);round={groups:families.map((p,g)=>({name:p.n,ids:shuffle(p.s).slice(0,4).map((s,i)=>({id:g*4+i,p:prefix()+s,g}))})),solved:[],mistakes:0,tiles:[]};round.tiles=shuffle(round.groups.flatMap(g=>g.ids));renderConnections()}
 function renderConnections(message='',bad=false){let r=round;$('game').innerHTML=shell('03 / Find four families','Group 16 plates into four sets of four. Only the last three digits count.')+`<div class="tiny">Mistakes: ${r.mistakes} · Groups found: ${r.solved.length}/4</div><div id="solved">${r.solved.map(g=>`<div class="solved g${g}"><b>${r.groups[g].name}</b>${r.groups[g].ids.map(t=>t.p).join(' · ')}</div>`).join('')}</div><div class="board">${r.tiles.filter(t=>!r.solved.includes(t.g)).map(t=>`<button class="tile ${selected.has(t.id)?'selected':''}" data-id="${t.id}" aria-label="${t.p}" aria-pressed="${selected.has(t.id)}">${plate(t.p)}</button>`).join('')}</div><div class="feedback ${bad?'bad':''}" role="status" aria-live="polite">${message}</div><div class="footer"><button class="action secondary" id="clear" ${done?'disabled':''}>Deselect</button><button class="action" id="submit" ${selected.size!==4||done?'disabled':''}>Submit group (${selected.size}/4)</button><button class="action secondary" id="next">New board →</button></div>`;$('game').querySelectorAll('.tile').forEach(b=>b.onclick=()=>{let id=+b.dataset.id;if(selected.has(id))selected.delete(id);else if(selected.size<4)selected.add(id);renderConnections();$('game').querySelector('[data-id="'+id+'"]')?.focus({preventScroll:true})});$('clear').onclick=()=>{selected.clear();renderConnections()};$('submit').onclick=()=>{if(selected.size!==4||done)return;let group=r.tiles.filter(t=>selected.has(t.id)),g=group[0].g;if(group.every(t=>t.g===g)){r.solved.push(g);selected.clear();discover(r.groups[g].name);award(true,20);done=r.solved.length===4;renderConnections(done?'Board complete! All four families discovered.':'Correct group! +20 points.');celebrate()}else{let counts={};group.forEach(t=>counts[t.g]=(counts[t.g]||0)+1);r.mistakes++;award(false);renderConnections(Math.max(...Object.values(counts))===3?'One away! Three plates belong together.':'Not a group yet. Look for a shared pattern.',true)}};$('next').onclick=newRound}
 function odd(){let common=pick(patterns.slice(0,6)),other=pick(patterns.filter(p=>p!==common)),plates=shuffle([...shuffle(common.s).slice(0,3).map(s=>({p:prefix()+s,odd:false})),{p:prefix()+pick(other.s),odd:true}]);round={family:common.n,plates};$('game').innerHTML=shell('04 / Find the imposter','Three plates share an exact pattern in their last three digits. One does not.')+`<div class="odd">${plates.map((p,i)=>`<button class="tile" data-i="${i}" aria-label="${p.p}">${plate(p.p)}</button>`).join('')}</div>`+controls();$('game').querySelectorAll('.tile').forEach(b=>b.onclick=()=>{if(done)return;let i=+b.dataset.i,ok=plates[i].odd;$('game').querySelectorAll('.tile').forEach((t,j)=>{t.disabled=true;if(plates[j].odd)t.classList.add('correct')});if(!ok)b.classList.add('wrong');finish(ok,(ok?(dailyMode?'Correct! ':'Correct! +10 points. '):'Not quite. ')+`Three plates: ${common.n.toLowerCase()}. The imposter: ${other.n.toLowerCase()}.`)})}
-function newRound(){done=false;selected.clear();dailyMode=mode==='daily';if(dailyMode)startDaily();else ({spot,equation,connections,odd}[mode])();if($('next'))$('next').onclick=()=>{newRound();const heading=$('game').querySelector('h2');heading.tabIndex=-1;heading.focus({preventScroll:true})}}
-if(location.hash==='#daily')mode='daily';
-const modeIcons={spot:'◎',equation:'±',connections:'▦',odd:'◇',daily:'☀'};
+function newRound(){done=false;selected.clear();dailyMode=mode==='daily';if(dailyMode)startDaily();else if(mode==='states')showStateGame();else ({spot,equation,connections,odd}[mode])();if($('next'))$('next').onclick=()=>{newRound();const heading=$('game').querySelector('h2');heading.tabIndex=-1;heading.focus({preventScroll:true})}}
+// One documented passenger issue per state. Formats are examples of character positions,
+// not a claim that every vehicle in that state uses the same plate.
+const STATE_DIGITS = 'https://www.dmv.ca.gov/portal/file/25vin12-pdf/';
+const PLATE_ARCHIVE = 'https://ricksplates.com/uscurrent.htm';
+const STATE_DECK = [
+ ["AL", "Alabama", "1AB1234", "A bay and sky backdrop, a small heart emblem, and a county-coded prefix.", "https://www.revenue.alabama.gov/license-plates/standard-passenger/"],
+ ["AK", "Alaska", "ABC 123", "Gold background with the Big Dipper and North Star from the state flag."],
+ ["AZ", "Arizona", "ABC1234", "This 2008–2020 series used a saguaro against a desert sunset."],
+ ["AR", "Arkansas", "ABC 12D", "A large diamond points to the public diamond mine near Murfreesboro."],
+ ["CA", "California", "123ABC4", "Red script over a white plate, with the three-digit block at the front in the 2026 series.", "https://www.dmv.ca.gov/portal/file/25vin12-pdf/"],
+ ["CO", "Colorado", "ABC-D12", "A row of white Rocky Mountain peaks against dark green."],
+ ["CT", "Connecticut", "AB 12345", "A pale blue fade, small state silhouette, and a constitution-themed motto."],
+ ["DE", "Delaware", "123456", "Gold on navy. Regular sedan plates can use only digits, and their length varies."],
+ ["FL", "Florida", "ABC D12", "Citrus over the state outline, framed by green characters.", "https://www.flhsmv.gov/pdf/bulletins/2026/RSTL%2026-002%20Shipping%20Regular%20Graphic%20New%20Design%20Florida%20License%20Plates.pdf"],
+ ["GA", "Georgia", "ABC1234", "A big peach in the middle of this white, standard-option plate.", "https://dor.georgia.gov/georgia-standard-license-plate-designs"],
+ ["HI", "Hawaii", "ABC 123", "A bright rainbow arches over the serial and an aloha greeting sits below."],
+ ["ID", "Idaho", "1A 1234B", "Dark mountains beneath a red sky, a potato-themed slogan, and a county prefix such as Ada’s 1A.", "https://itd.idaho.gov/dmv/registrations-plates-titles/license-plates/"],
+ ["IL", "Illinois", "AB 12345", "Abraham Lincoln appears beside the Chicago and Springfield skylines."],
+ ["IN", "Indiana", "123ABC", "Blue characters above a rural scene with a covered bridge.", "https://www.in.gov/bmv/registration-plates/vehicle-registrations/historic-vehicle-and-authentic-model-year-license-plates/indiana-authentic-model-year-license-plates-2000-present/"],
+ ["IA", "Iowa", "ABC 123", "City buildings, a farm, and a wind turbine share the same horizon."],
+ ["KS", "Kansas", "1234ABC", "The Statehouse dome sits inside the state silhouette on a blue-to-gold gradient.", "https://www.ksrevenue.gov/dovnewplate.html"],
+ ["KY", "Kentucky", "A1B234", "A light-blue gradient, small state outline, and a county label under the serial."],
+ ["LA", "Louisiana", "123 ABC", "Blue characters on the 2016-era pelican plate with a sportsman-themed slogan."],
+ ["ME", "Maine", "123 ABC", "An eastern white pine and a North Star share the 2025 Vacationland plate.", "https://www.maine.gov/sos/kids/government/license-plates"],
+ ["MD", "Maryland", "1AB2345", "The red, white, yellow and black state flag runs along the bottom.", "https://mva.maryland.gov/your-mva-guide/businesses/bulletins-businesses/transferring-plates"],
+ ["MA", "Massachusetts", "1ABC 23", "Red serial, blue lettering, and a bottom line about the spirit of America."],
+ ["MI", "Michigan", "ABC 1234", "A clean white design with a blue wave and Pure branding."],
+ ["MN", "Minnesota", "ABC 123", "A lake and forest scene nod to the nickname about ten thousand lakes."],
+ ["MS", "Mississippi", "ABC 123", "A magnolia blossom in a blue circle separates the groups.", "https://www.dor.ms.gov/motor-vehicle/available-license-plates"],
+ ["MO", "Missouri", "AB1 C2D", "Red and navy waves frame a bicentennial dated 1821 to 2021.", "https://dor.mo.gov/news/newsitem/uuid/149ed918-2985-4f96-9b57-75e57df86ae2"],
+ ["MT", "Montana", "1-AB1234", "A big white state outline on blue and a county number before the main serial.", "https://mca.legmt.gov/bills/mca/title_0610/chapter_0030/part_0030/section_0320/0610-0030-0030-0320.html"],
+ ["NE", "Nebraska", "ABC 123", "The 2023 design uses a State Capitol mosaic. This example is a large-county issue."],
+ ["NV", "Nevada", "123 A45", "Multicolored mountains and a small state silhouette between serial groups.", "https://dmv.nv.gov/platesmain.htm"],
+ ["NH", "New Hampshire", "123 4567", "An all-digit series on a design honoring the Old Man of the Mountain."],
+ ["NJ", "New Jersey", "A12-BCD", "A pale yellow fade and a state-shaped divider on the Garden State design."],
+ ["NM", "New Mexico", "ABC-123", "A bright turquoise option with the four-direction Zia sun."],
+ ["NY", "New York", "ABC-1234", "Niagara Falls and the Statue of Liberty share the Excelsior design.", "https://www.ejustice.ny.gov/LawEnforcement/docs/dmv/P6%20-%20Issuance%20of%20Excelsior%20Plates.pdf"],
+ ["NC", "North Carolina", "ABC-1234", "The Wright Flyer over a blue horizon on the First in Flight issue.", "https://www.ncdot.gov/dmv/title-registration/license-plates/Pages/default.aspx"],
+ ["ND", "North Dakota", "123 ABC", "A bison at sunrise on the open prairie, above a peace-garden slogan.", "https://www.dot.nd.gov/motor-vehicle/license-plates"],
+ ["OH", "Ohio", "ABC 1234", "A child on a tree swing, fields, and a city skyline under an aviation-themed sunrise.", "https://governor.ohio.gov/media/news-and-media/Governor-DeWine-Unveils-New-Standard-License-Plate-10212021"],
+ ["OK", "Oklahoma", "ABC-123", "The 2024 red design puts a white star between the serial groups.", "https://oklahoma.gov/service/popular-services/license-plates.html"],
+ ["OR", "Oregon", "123 ABC", "A Douglas fir separates the serial groups, with a mountain behind it."],
+ ["PA", "Pennsylvania", "ABC1234", "A pale Liberty Bell sits behind the serial on the 2025 freedom-themed design.", "https://www.pa.gov/content/dam/copapwp-pagov/en/dmv/documents/business-partners/driver-and-vehicle-services-bulletin/bulletin-25-11.pdf"],
+ ["RI", "Rhode Island", "1AB 234", "The 2023 design combines five blue waves with an anchor."],
+ ["SC", "South Carolina", "123ABC", "A palmetto flag marks a 2026 plate about the Revolutionary War.", "https://dmv.sc.gov/Vehicle-Owners/Registration/License-Plates"],
+ ["SD", "South Dakota", "1AB 123", "Mount Rushmore sits behind a serial whose front group encodes the county.", "https://dor.sd.gov/newsroom/south-dakota-to-begin-license-plate-reissue-january-2023/"],
+ ["TN", "Tennessee", "ABC 1234", "A blue Volunteer State design with a three-star symbol and a county label.", "https://www.tn.gov/governor/news/2021/10/5/gov--lee-unveils-new-license-plate-design-picked-by-tennesseans.html"],
+ ["TX", "Texas", "ABC-1234", "Black characters on white, with a small five-point star in the upper left.", "https://www.txdmv.gov/motorists/license-plates"],
+ ["UT", "Utah", "A12 3BC", "A Life Elevated design featuring the red-rock Delicate Arch.", "https://dmv.utah.gov/plates/license-plates/arches/"],
+ ["VT", "Vermont", "ABC 123", "A small white evergreen sits in the corner of a solid green plate."],
+ ["VA", "Virginia", "ABC-1234", "A blue-on-white plate with a little red heart in the lovers slogan.", "https://select.dmv.virginia.gov/select/help/vlic/vlic4305.pdf"],
+ ["WA", "Washington", "ABC1234", "A light-blue Mount Rainier rises behind the serial.", "https://wsp.wa.gov/wp-content/uploads/2026/02/Washington-DOL-License-Plates.pdf"],
+ ["WV", "West Virginia", "1AB 2345", "A dark blue name bar and a tiny state-outline divider on the Wild, Wonderful issue."],
+ ["WI", "Wisconsin", "ABC-1234", "A barn and lake sit above a dairy-themed slogan.", "https://wisconsindot.gov/Pages/about-wisdot/newsroom/news-rel/020625bplate.aspx"],
+ ["WY", "Wyoming", "1A 1234", "The 2025 flag design features a bucking horse and rider plus a county number.", "https://www.uwyo.edu/transportation/parking/license-plate-format.html"]
+];
+const stateTones=[
+ ['#fff0b6','#ab7138','#603c35'],['#ffe3d4','#af6e46','#68402d'],
+ ['#daf4df','#69a681','#284c3d'],['#e6ebff','#8c9ccf','#3d4772'],
+ ['#efe1fa','#aa8ac8','#53376d']
+];
+const tripKey='plateSpotterStateRoadTripV1';
+const tripFresh=()=>({seen:[],stamps:[],focus:'mix',lap:0});
+let trip=tripFresh();
+try{
+ const old=JSON.parse(localStorage.getItem(tripKey));
+ if(old&&typeof old==='object'){
+  for(const k of ['seen','stamps'])if(Array.isArray(old[k]))trip[k]=[...new Set(old[k].filter(abbr=>STATE_DECK.some(x=>x[0]===abbr)))];
+  if(['mix','place','format'].includes(old.focus))trip.focus=old.focus;
+  if(Number.isSafeInteger(old.lap)&&old.lap>=0)trip.lap=old.lap;
+ }
+}catch{}
+function saveTrip(){try{localStorage.setItem(tripKey,JSON.stringify(trip))}catch{}}
+function statePuzzle(entry,focus,turn){
+ const [abbr,name,mask,detail,source]=entry;
+ const type=focus==='mix'?(abbr==='CA'||turn%2===1?'format':'place'):focus;
+ const available=STATE_DECK.filter(x=>x!==entry);
+ const signature=s=>s.toUpperCase().replace(/[^A-Z0-9]/g,'').replace(/[A-Z]/g,'A').replace(/[0-9]/g,'1');
+ const unique=new Map(shuffle(available).map(x=>[signature(x[2]),x[2]]));unique.delete(signature(mask));
+ // A design can span multiple serial series; don't use its other documented layouts as distractors.
+ const variants={
+  AL:['12A1234','12AB123','1A12345','1ABC123','1ABCD12'],
+  AZ:['123ABC','ABC1DE','ABC1DEF'],AR:['123ABC'],CA:['1ABC234'],
+  CO:['ABC123','123ABC'],CT:['123ABC','1ABCD2'],FL:['123ABC','ABC123','AB123C','12ABCD','1234AB','A123BC','A12BCD','AB12CD','A1234B'],
+  ID:['A12345','12A1234','1A12345','1AA1234','1AAB123','12AA123','A1234B','AA123B','AAB12C','1AABC1D'],
+  IL:['AB1234','AB12345'],IN:['123A','123AB'],KY:['ABC123'],
+  MA:['123A12','123ABC','1234AB','12AB12','123AB1','1AB234','12A123'],
+  MN:['123ABC'],MT:['12AB123','1-12345A','12-1234A'],NE:['1A1234','1AB123','12A123','12AB12'],
+  NV:['12A345','123ABC'],NH:['123456'],NJ:['ABC12D','AB123C','ABC1234'],
+  NM:['123ABC','ABCD12'],NC:['ABC123'],OR:['ABC123'],SD:['1A1234','12A123'],
+  TN:['123ABCD'],TX:['123ABCD'],UT:['1ABC2','1A2BC'],VT:['12AB3','1AB23','123A4','1A234'],
+  WA:['123ABC'],WV:['1AA2345','ABC1234'],WI:['123ABC'],WY:['12A123','1A123B','12A123B']
+ };
+ for(const variant of variants[abbr]||[])unique.delete(signature(variant));
+ const wrong=type==='place'?shuffle(available).slice(0,3).map(x=>x[1])
+    :[...(abbr==='CA'?['1ABC234']:[]),...shuffle([...unique.values()]).slice(0,abbr==='CA'?2:3)];
+ const correct=type==='place'?name:mask;
+ return {abbr,name,mask,detail,source,type,correct,options:shuffle([correct,...wrong])};
+}
+function passportMarkup(){
+ return `<details class="state-passport"><summary>Open your 50-state stamp book</summary><ul>${STATE_DECK.map(([code,name])=>`<li class="${trip.stamps.includes(code)?'stamped':''}" title="${name}" aria-label="${name}: ${trip.stamps.includes(code)?'stamped':'not stamped'}">${code}${trip.stamps.includes(code)?' ✓':''}</li>`).join('')}</ul><p>Play an example from each state. Older, specialty and personalized plates may look different. Format alone often can’t identify a state.</p><p><a href="${PLATE_ARCHIVE}" target="_blank" rel="noopener">Passenger plate photo archive</a></p></details>`;
+}
+function showStateGame(keep){
+ let choices=STATE_DECK.filter(x=>!trip.seen.includes(x[0]));
+ if(!choices.length){trip.lap++;trip.seen=[];saveTrip();choices=[...STATE_DECK];}
+ let optionsOnLap=trip.lap>0&&choices.some(x=>!trip.stamps.includes(x[0]))?choices.filter(x=>!trip.stamps.includes(x[0])):choices;
+ const entry=keep??(trip.lap===0&&!trip.seen.includes('CA')?STATE_DECK.find(x=>x[0]==='CA'):pick(optionsOnLap));
+ const card=statePuzzle(entry,trip.focus,trip.seen.length);
+ round=card;
+ const theme=stateTones[Math.max(0,STATE_DECK.indexOf(entry))%stateTones.length];
+ const modes=[['mix','Mix it up'],['place','Guess state'],['format','Match format']];
+ $('game').innerHTML=shell('05 / Plate trivia','Learn how real U.S. passenger plates look and how their serials are arranged. Collect all 50 state stamps.')+
+ `<div class="quiz-toolbar"><span class="passport-count" id="stamp-count">${trip.stamps.length}/50 states stamped</span><fieldset><legend>Trivia type</legend>${modes.map(([key,title])=>`<button data-focus="${key}" aria-pressed="${trip.focus===key}">${title}</button>`).join('')}</fieldset></div>
+ <div class="state-card" style="--card:${theme[0]};--card-line:${theme[1]};--card-ink:${theme[2]}">
+ <span class="state">${card.type==='format'?card.name:'Mystery state'}</span>
+ <b class="number">${card.type==='format'?'? ? ?':card.mask}</b>
+ <span class="scene">${card.abbr==='CA'&&card.type==='format'?'The serial order changed in 2026.':card.detail}</span></div>
+ <div class="prompt">${card.type==='format'?'Which letter-and-number layout matches this issue?':'Which state matches both clues?'}</div>
+ <div id="choices" class="choices"></div><p class="hint">Letters and digits show positions only, not real registrations.</p>`+
+ controls('<p class="state-source" id="state-source" hidden></p>')+
+ passportMarkup();
+ $('game').querySelectorAll('[data-focus]').forEach(b=>b.onclick=()=>{const focus=b.dataset.focus;if(trip.focus===focus)return;trip.focus=focus;saveTrip();if(!done){showStateGame(entry);$('game').querySelector('[data-focus="'+focus+'"]')?.focus()}else {$('game').querySelectorAll('[data-focus]').forEach(x=>x.setAttribute('aria-pressed',String(x===b)))}});
+ $('next').onclick=()=>{newRound();const h=$('game').querySelector('h2');h.tabIndex=-1;h.focus({preventScroll:true})};
+ answerUI(card.options,(i,b)=>{
+  if(done)return;
+  done=true;
+  const ok=card.options[i]===card.correct,newStamp=ok&&!trip.stamps.includes(card.abbr);
+  if(!trip.seen.includes(card.abbr))trip.seen.push(card.abbr);
+  if(newStamp)trip.stamps.push(card.abbr);
+  saveTrip();
+  award(ok);
+  $('stamp-count').textContent=trip.stamps.length+'/50 states stamped';
+  const previous=$('game').querySelector('.state-passport'), isOpen=previous.open;
+  previous.outerHTML=passportMarkup();
+  $('game').querySelector('.state-passport').open=isOpen;
+  $('game').querySelectorAll('.choice').forEach((c,j)=>{c.disabled=true;if(card.options[j]===card.correct)c.classList.add('correct')});
+  if(!ok)b.classList.add('wrong');
+  const feedback=$('feedback');
+  const facts={
+   AK:' The star pattern is the Big Dipper beside the North Star.',
+   DE:' The all-digit example is for sedans; other vehicle classes can use letter prefixes.',
+   ID:' Here 1A represents Ada County. The prefix can change with the county.',
+   MA:' This standard series codes the expiration month into the serial.',
+   MT:' The number at the front is a county code.',
+   NE:' The pictured letter-first order is used in certain larger counties; other counties use numeric prefixes.',
+   NM:' New Mexico also issues non-turquoise designs with different layouts.',
+   SD:' The front group starts with a county code; the rest of the layout can vary.',
+   UT:' The arch issue is only one option; Utah uses other designs and serial layouts.',
+   WY:' The front number is a county code. P in the pictured example denotes a passenger car.'
+  };
+  const ca=card.abbr==='CA'?' The old layout was one digit, three letters, then three digits (1ABC234). The leading 9 was the final batch of that old layout. The 2026 layout is three digits, three letters, then one digit.':(facts[card.abbr]||'');
+  feedback.classList.toggle('bad',!ok);
+  feedback.textContent=(newStamp?'New stamp! +10 points. ':ok?'Correct! +10 points. ':'Pit stop! ')+card.name+' · '+card.mask+'.'+ca;
+  $('game').querySelector('.state-card .state').textContent=card.name;
+  $('game').querySelector('.state-card .number').textContent=card.mask;
+  const sourceLink=document.createElement('a');sourceLink.href=card.source||PLATE_ARCHIVE;sourceLink.target='_blank';sourceLink.rel='noopener';sourceLink.textContent=card.abbr==='CA'?'California DMV format bulletin ↗':'See the reference plate ↗';
+  $('state-source').replaceChildren(sourceLink);$('state-source').hidden=false;
+  $('next').disabled=false;$('next').textContent=trip.stamps.length===50?'Keep exploring →':'Next state →';
+  if(ok)celebrate();
+ });
+}
+
+if(location.hash==='#daily')mode='daily';else if(location.hash==='#states')mode='states';
+const modeIcons={spot:'◎',equation:'±',connections:'▦',odd:'◇',daily:'☀',states:'⚑'};
 let honks=0,honkTimer;const mascot=$('mascot');
 mascot.onclick=()=>{const line=['Beep beep!','Purr-king only','Nice ride!','Meow!'][honks++%4];$('mascot-bubble').textContent=line;mascot.classList.remove('honk');void mascot.offsetWidth;mascot.classList.add('honk');clearTimeout(honkTimer);honkTimer=setTimeout(()=>{mascot.classList.remove('honk');$('mascot-bubble').textContent='Beep?'},1400)};
 
-$('nav').innerHTML=modes.map(([id,name])=>`<button data-mode="${id}" class="${id===mode?'active':''}" aria-pressed="${id===mode}"><span class="nav-icon" aria-hidden="true">${modeIcons[id]}</span>${name}</button>`).join('');$('nav').querySelectorAll('button').forEach(b=>b.onclick=()=>{if(mode===b.dataset.mode)return;mode=b.dataset.mode;history.replaceState(null,'',mode==='daily'?'#daily':location.pathname+location.search);$('nav').querySelectorAll('button').forEach(t=>{t.classList.toggle('active',t===b);t.setAttribute('aria-pressed',String(t===b))});newRound()});$('reset').onclick=()=>{if(confirm('Reset all points and streaks?')){Object.assign(stats,{score:0,streak:0,best:0});update()}};update();newRound();
+$('nav').innerHTML=modes.map(([id,name])=>`<button data-mode="${id}" class="${id===mode?'active':''}" aria-pressed="${id===mode}"><span class="nav-icon" aria-hidden="true">${modeIcons[id]}</span>${name}</button>`).join('');$('nav').querySelectorAll('button').forEach(b=>b.onclick=()=>{if(mode===b.dataset.mode)return;mode=b.dataset.mode;history.replaceState(null,'',mode==='daily'?'#daily':mode==='states'?'#states':location.pathname+location.search);$('nav').querySelectorAll('button').forEach(t=>{t.classList.toggle('active',t===b);t.setAttribute('aria-pressed',String(t===b))});newRound()});$('reset').onclick=()=>{if(confirm('Reset all points and streaks?')){Object.assign(stats,{score:0,streak:0,best:0});update()}};update();newRound();
 </script></body></html>
