@@ -32,3 +32,21 @@ test('daily seeds are reproducible for a date and change by date and round',()=>
   assert.notDeepEqual(make('2026-12-14',0),make('2026-12-15',0));
   assert.notDeepEqual(make('2026-12-14',0),make('2026-12-14',1));
 });
+test('road trip covers all 50 states with four unique options in both quiz types',()=>{
+  const r=run(`(()=>{
+    const all=STATE_DECK;
+    const signature=s=>s.replace(/[^A-Z0-9]/g,'').replace(/[A-Z]/g,'A').replace(/[0-9]/g,'1');
+    let masks=true,places=true,sources=true;
+    for(const q of all){
+      for(let i=0;i<24;i++){
+        const a=statePuzzle(q,'format',i), b=statePuzzle(q,'place',i);
+        masks &&= a.options.length===4 && new Set(a.options.map(signature)).size===4 && a.options.includes(q[2]);
+        places &&= b.options.length===4 && new Set(b.options).size===4 && b.options.includes(q[1]);
+      }
+      sources &&= (q[4]||PLATE_ARCHIVE).startsWith('https://');
+    }
+    const ca=statePuzzle(all.find(x=>x[0]==='CA'),'mix',0);
+    return [new Set(all.map(x=>x[0])).size,masks,places,sources,ca.correct,ca.options.includes('1ABC234')]
+  })()`);
+  assert.deepEqual(Array.from(r),[50,true,true,true,'123ABC4',true]);
+});
